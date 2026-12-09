@@ -1,143 +1,178 @@
-<!DOCTYPE html> <!-- this tells the browser nga HTML5 ang gamit nako -->
-<html lang="en"> <!-- kani mo set para ang language sa atung website is English -->
+<!DOCTYPE html>
+<html lang="en">
 
- <head>   <!-- diri nato ibutang ang basic information sa website -->
-
+<head>
     <meta charset="UTF-8">
-    <!-- para ma correct ug tarong ang pagka display sa mga letters ug symbols sa website -->
-     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-     <!-- para ma fit ang atong website bisan cellphone or computer ang gamiton -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>How to Promote a Small Business Using Social Media</title>
-    <!-- This is the title nga makita nato sa browser tab -->
 
-    <!-- kani sya nga mga link gigamit aron makuha ang Inter font gikan sa google fonts para gamiton sa atong website. -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Inter font from Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-<!-- kani nga link nag connect sa HTML didto sa atong style.css file aron ma apply ang design ug layout sa website. -->
-<link rel="stylesheet" href="style.css">
+    <!-- Connect the external CSS file -->
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <!-- Diri nato ibutang ang mga content nga makitas atong website -->
 
-    <header>
-        <!-- Mao ni ang top part sa atong website usually naa diri ang title -->
-        <h1>How to Promote a Small Business Using Social Media</h1>
+    <!-- Header -->
+    <header class="site-header">
+        <h1>SMALL BUSINESS GUIDE</h1>
+
+        <!-- Mobile navigation menu -->
+        <details class="mobile-menu">
+            <summary>MENU</summary>
+            <nav aria-label="Mobile navigation">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#tips">Tips</a></li>
+                    <li><a href="#experience">Our Experience</a></li>
+                    <li><a href="#conclusion">Conclusion</a></li>
+                </ul>
+            </nav>
+        </details>
     </header>
 
-    <nav>
-         <!-- Diri nato ibutang ang navigation links sa website -->
-        <ul>
-            <!-- This creates a list para ma organize ang mga links -->
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#tips">Tips</a></li>
-            <li><a href="#experience">Our Experience</a></li>
-            <li><a href="#conclusion">Conclusion</a></li>
-        </ul>
-    </nav>
+    <main>
 
-   <main>
-    <!-- Diri nato ibutang ang main content sa website -->
-    <section id="home">
-        <!-- this section contains the introduction sa atong website -->
-        <h2>Simple Ways to Promote Your Business</h2>
-        <p>Learn how social media can help small businesses reach more customers, share their products, and build real connections.</p>
+        <!-- Home / Hero section -->
+        <section id="home">
+            <div class="hero-copy">
+                <p class="eyebrow">A SIMPLE GUIDE FOR NEW BUSINESS OWNERS</p>
+                <h2>How to Promote a Small Business Using Social Media</h2>
 
-     <article>
-         <!-- Diri nato ibutang ang content nga related sa usa ka topic -->
-            
-            
-            <figure>
-                 <!-- Diri nato ibutang ang image ug iyang mga caption -->
-                <img src="images/product.jpg" alt="Our small business food product">
-                
+                <p class="hero-description">
+                    <span class="desktop-copy">Learn how social media can help small businesses reach more customers, share their products, and build real connections.</span>
+                    <span class="mobile-copy">Learn how social media can help small businesses reach more customers and share their products.</span>
+                </p>
+
+                <a class="primary-button" href="#tips">Explore Tips</a>
+            </div>
+
+            <figure class="hero-photo">
+                <img src="images/product.jpg" alt="Food products from our small business activity">
             </figure>
-            <figure>
-                <img src="images/customers.jpg" alt="Our first customers">
-                 
+        </section>
+
+        <!-- Desktop navigation appears below the Home section, as in Figma -->
+        <nav class="desktop-nav" aria-label="Main navigation">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#tips">Tips</a></li>
+                <li><a href="#experience">Our Experience</a></li>
+                <li><a href="#conclusion">Conclusion</a></li>
+            </ul>
+        </nav>
+
+        <!-- About the Project section -->
+        <section id="about">
+            <p class="eyebrow">ABOUT THE PROJECT</p>
+            <h2>Why Social Media Is Important</h2>
+
+            <div class="about-content">
+                <div class="about-copy">
+                    <p class="desktop-copy">Social media allows small businesses to promote their products, connect with customers, and reach more people. Platforms like Facebook make it easy to share pictures, updates, and information.</p>
+                    <p class="desktop-copy">Even a small school business can use a simple post to let more people know what it offers.</p>
+                    <p class="mobile-copy">Social media helps small businesses promote products, connect with customers, and reach more people.</p>
+                </div>
+
+                <figure class="about-photo">
+                    <img src="images/team.jpg" alt="Our group during the school business activity">
+                </figure>
+            </div>
+        </section>
+
+        <!-- Practical Ideas / Tips section -->
+        <section id="tips">
+            <p class="eyebrow">PRACTICAL IDEAS</p>
+            <h2>Simple Ways to Promote Your Business</h2>
+            <p>Start with these easy steps when sharing your products online.</p>
+
+            <div class="tips-grid">
+                <article class="tip-card">
+                    <h3>Create a Business Page</h3>
+                    <p>Create a Facebook page where customers can see your products and learn about your business.</p>
+                </article>
+
+                <article class="tip-card">
+                    <h3>Post Product Pictures</h3>
+                    <p>Share clear and attractive pictures so people can see what you are selling.</p>
+                </article>
+
+                <article class="tip-card">
+                    <h3>Interact With Customers</h3>
+                    <p>Reply to comments and messages to build good relationships with your customers.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Our Experience section -->
+        <section id="experience">
+            <div class="experience-heading">
+                <p class="eyebrow">OUR EXPERIENCE</p>
+                <h2>What We Learned From Our School Business</h2>
+            </div>
+
+            <figure class="experience-photo">
+                <img src="images/customers.jpg" alt="Customers during our school business activity">
             </figure>
-            <figure>
-                 <img src="images/team.jpg" alt="Our small business team">
-                 
+
+            <div class="experience-copy">
+                <p class="desktop-copy">During our Grade 12 school activity, our group sold food products and used Facebook to share pictures of what we were selling. It helped us reach people and get attention for our products.</p>
+                <p class="desktop-copy">This experience taught us that social media can help even small businesses introduce their products to more people.</p>
+                <p class="mobile-copy">Our group sold food products during our Grade 12 school activity and used Facebook to promote them. We learned that social media can help small businesses reach more people.</p>
+            </div>
+        </section>
+
+        <!-- About Me section -->
+        <section id="about-me">
+            <p class="eyebrow about-me-label">About Me</p>
+
+            <figure class="profile-photo">
+                <img src="images/Jhay.jpg" alt="Photo of Jhay">
             </figure>
-                 
-   
-        </article>
 
-    <aside>
-         <!-- diri nato ibutang ang additional information or quick tips -->
-        
-        
-    </aside>
-    </section>
+            <div class="about-me-interests">
+                <h3>Interests</h3>
+                <ul>
+                    <li>Technology</li>
+                    <li>Business</li>
+                    <li>Social Media</li>
+                </ul>
+            </div>
 
+            <div class="about-me-copy">
+                <h2>Hello, I'm Jhay!</h2>
+                <p class="student-role">First Year BSIT Student</p>
 
+                <div class="desktop-bio">
+                    <p>I'm a student who is interested in learning about business and social media. I created this blog to share simple and practical ways to promote small businesses online.</p>
+                    <p>Through this project, I learned how social media can help businesses showcase their products, reach more customers, and build connections with people.</p>
+                    <p>I hope this blog inspires others to explore the opportunities that social media can offer.</p>
+                </div>
 
-    <section id="about">
-          <h2>Why Social Media Is Important</h2>
-            <p>Social media allows small businesses to promote their products, connect with customers, and reach more people. Platforms like Facebook make it easy to share pictures, updates, and information.</p>
-            <p>Even a small school business can use a simple post to let more people know what it offers.</p>
-   </section>
+                <p class="mobile-bio">I'm a student interested in technology, business, and social media. I created this blog to share simple ways to promote small businesses online. Through this project, I learned how social media helps businesses showcase products, reach customers, and build connections.</p>
+            </div>
+        </section>
 
-   <section id="tips">
-    <h2>Simple Ways to Promote Your Business</h2>
+        <!-- Conclusion section -->
+        <section id="conclusion">
+            <p class="eyebrow">CONCLUSION</p>
+            <h2>Start Small, Connect With More People</h2>
+            <p>Social media is a useful tool for small businesses because it helps promote products, reach customers, and build connections.</p>
+        </section>
 
-    <h3>Create a Business Page</h3>
-    <p>Create a Facebook page where customers can see your products and learn about your business.</p>
+    </main>
 
-    <h3>Post Product Pictures</h3>
-    <p>Share clear and attractive pictures so people can see what you are selling.</p>
-
-    <h3>Interact With Customers</h3>
-    <p>Reply to comments and messages to build good relationships with your customers.</p>
-
-    
-    
-   </section>
-
-   <section id="experience">
-    <h2>What We Learned From Our School Business</h2>
-
-    <p>During our Grade 12 school activity, our group sold food products and used Facebook to share pictures of what we were selling. It helped us reach people and get attention for our products.</p>
-
-    <p>This experience taught us that social media can help even small businesses introduce their products to more people.</p>
-   </section>
-
-   <section id="about-me">
-      <img src="images/Jhay.jpg" alt="Photo of Jhay" class="profile-photo">
-    <h2>About Me</h2>
-    <h3>Hello, I'm Jhay!</h3>
-    <p>First Year BSIT Student</p>
-    <h3>Interests</h3>
-    <ul>
-        <li>Technology</li>
-        <li>Business</li>
-        <li>Social Media</li>
-    </ul>
-    <p>I'm a student who is interested in learning about business and social media. I created this blog to share simple and practical ways to promote small businesses online.</p>
-    <p>Through this project, I learned how social media can help businesses showcase their products, reach more customers, and build connections with people.</p>
-    <p>I hope this blog inspires others to explore the opportunities social media can offer</p>
-   </section>
-
-   <section id="conclusion">
-    <h2>Start Small, Connect With More People</h2>
-
-    <p>Social media is a useful tool for small businesses because it helps promote products, reach customers, and build connections.</p>
-   </section>
-
-</main>
-
-<footer>
-      <!-- mao ni ang pinakaubos nga part sa atong website usually naa diri ang creator or copyright information -->
-
-    <p>SMALL BUSINESS GUIDE</p>
-    <p>Created by Jhay A. Lumacang · 2026</p>
-    
-</footer>
+    <!-- Footer -->
+    <footer>
+        <p>SMALL BUSINESS GUIDE</p>
+        <p>Created by Jhay A. Lumacang · 2026</p>
+    </footer>
 
 </body>
-
 </html>
