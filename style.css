@@ -1,0 +1,312 @@
+/* Stage 2 - Box-sizing */
+
+/* kani nga code nag set sa boxsizing sa tanang elements aron mas dali e control ang ilang size. */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+
+/* Stage 3 - Design Spec */
+
+/* mao ni ang color palette nga gigamit sa atong Figma design. */
+:root {
+    --cream: #FFF8EF;
+    --ink: #25231F;
+    --forest-green: #365B45;
+    --terracotta: #A84E2A;
+    --sand: #EADCCB;
+
+    /* Spacing nga based sa multiples of 8px. */
+    --space-1: 8px;
+    --space-2: 16px;
+    --space-3: 24px;
+    --space-4: 32px;
+    --space-5: 48px;
+    --space-6: 64px;
+}
+
+/* main design sa atong website. */
+body {
+    margin: 0;
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.6;
+    color: var(--ink);
+    background-color: var(--cream);
+}
+
+/* tangtangon ang default top margin sa mga text elements. */
+h1,
+h2,
+h3,
+p {
+    margin-top: 0;
+}
+
+/* main title sa website. */
+h1 {
+    margin-bottom: var(--space-2);
+    font-size: 44px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+/* mga section title. */
+h2 {
+    margin-bottom: var(--space-2);
+    color: var(--forest-green);
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+/* subheadings sa atong content. */
+h3 {
+    margin-bottom: var(--space-1);
+    color: var(--forest-green);
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+/* paragraphs sa atong website. */
+p {
+    margin-bottom: var(--space-3);
+    font-size: 16px;
+}
+
+/* text nga makita ubos sa mga pictures. */
+figcaption {
+    margin-top: var(--space-1);
+    color: var(--ink);
+    font-size: 13px;
+    font-weight: 500;
+    text-align: center;
+}
+
+
+/* Stage 4 - Layout */
+
+/* header design */
+header {
+    padding: var(--space-6) var(--space-3);
+    color: var(--cream);
+    background-color: var(--forest-green);
+    text-align: center;
+}
+
+/* main title sa header */
+header h1 {
+    max-width: 1000px;
+    margin: 0 auto;
+    color: var(--cream);
+}
+
+/* navigation design */
+nav {
+    padding: var(--space-2) var(--space-3);
+    background-color: var(--ink);
+}
+
+/* flexbox para ma-arrange ang navigation links */
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--space-2) var(--space-3);
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0;
+    list-style: none;
+}
+
+/* navigation links */
+nav a {
+    display: block;
+    padding: var(--space-1) var(--space-2);
+    color: var(--cream);
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+/* effect kung i-hover ang navigation links */
+nav a:hover,
+nav a:focus {
+    color: var(--sand);
+    text-decoration: underline;
+}
+
+/* main content layout */
+main {
+    width: 100%;
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: var(--space-6) var(--space-3);
+}
+
+/* design sa kada section */
+section {
+    margin-bottom: var(--space-5);
+    padding: var(--space-4);
+    background-color: var(--cream);
+    border: 1px solid var(--sand);
+    border-radius: 16px;
+}
+
+/* grid layout para sa Home section */
+#home {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(220px, 1fr);
+    gap: var(--space-3);
+    align-items: start;
+    background-color: transparent;
+    border: 0;
+    padding: 0;
+}
+
+/* full width ang heading ug introduction */
+#home > h2,
+#home > p {
+    grid-column: 1 / -1;
+    margin-bottom: 0;
+}
+
+/* arrangement sa article ug pictures */
+#home article {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-2);
+    padding: var(--space-3);
+    background-color: var(--cream);
+    border: 1px solid var(--sand);
+    border-radius: 16px;
+}
+
+/* full width ang article heading ug paragraph */
+#home article h3,
+#home article > p {
+    grid-column: 1 / -1;
+}
+
+/* picture layout */
+figure {
+    min-width: 0;
+    margin: 0;
+}
+
+figure img {
+    display: block;
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* quick Tip design */
+aside {
+    padding: var(--space-3);
+    background-color: var(--sand);
+    border-radius: 16px;
+}
+
+aside p {
+    margin-bottom: 0;
+}
+
+/* spacing sa tips headings */
+#tips h3 {
+    margin-top: var(--space-3);
+}
+
+#tips h3:first-of-type {
+    margin-top: var(--space-2);
+}
+
+/* footer design */
+footer {
+    padding: var(--space-4) var(--space-3);
+    color: var(--cream);
+    background-color: var(--forest-green);
+    text-align: center;
+}
+
+footer p {
+    margin-bottom: var(--space-1);
+}
+
+footer p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* Stage 5 - Media Query */
+
+/* kani nga code para ma adjust ang website kung cellphone ang gamiton. */
+@media screen and (max-width: 600px) {
+
+    /* Header */
+    header {
+        padding: var(--space-4) var(--space-2);
+    }
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    /* Navigation */
+    nav {
+        padding: var(--space-1);
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 0;
+    }
+
+    nav a {
+        padding: var(--space-1) var(--space-2);
+    }
+
+    /* Main content */
+    main {
+        padding: var(--space-4) var(--space-2);
+    }
+
+    /* Section headings */
+    h2 {
+        font-size: 24px;
+    }
+
+    h3 {
+        font-size: 18px;
+    }
+
+    /* home section */
+    #home {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    /* pictures arrangement */
+    #home article {
+        grid-template-columns: minmax(0, 1fr);
+        min-width: 0;
+    }
+
+    /* section spacing */
+    section {
+        padding: var(--space-3);
+    }
+
+    /* images */
+    figure img {
+        width: 100%;
+        height: auto;
+        max-height: 260px;
+    }
+}
