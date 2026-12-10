@@ -1,19 +1,17 @@
-/* =========================================================
-   STAGE 2 - BOX SIZING
-   Kining rule mo-apil sa padding ug border sa element width.
-   Mas sayon nato ma-control ang sukod sa boxes.
-   ========================================================= */
+/* 
+   STAGE 2 - BOX SIZING sukod sa mga elements like border
+   */
 *,
 *::before,
 *::after {
     box-sizing: border-box;
 }
 
-/* =========================================================
+/* 
    STAGE 3 - FIGMA DESIGN SPECIFICATIONS
-   Diri ibutang ang colors ug spacing values nga balik-balik gamiton.
-   Para kung naay usbon, diri ra nato usbon ang value.
-   ========================================================= */
+   diri ibutang ang colors ug spacing values nga balik2 gamiton.
+   Para kung naay utrohon, diri ra nato utrohon ang value.
+    */
 :root {
     --cream: #FFF8EF;
     --ink: #25231F;
@@ -29,12 +27,12 @@
     --space-6: 64px;
 }
 
-/* HTML PAGE: Smooth ang pag-scroll kung i-click ang navigation links. */
+/* HTML PAGE: smooth ang pagscroll kung iclick ang navigation links. */
 html {
     scroll-behavior: smooth;
 }
 
-/* BODY: General font, text color, background color, ug page spacing. */
+/* BODY: general font, text color, background color, ug page spacing. */
 body {
     margin: 0;
     color: var(--ink);
@@ -45,7 +43,7 @@ body {
     line-height: 1.625;
 }
 
-/* TEXT RESET: Tangtangon ang default top margin aron consistent ang spacing. */
+/* TEXT RESET: tangtangon ang default top margin aron consistent ang spacing. */
 h1,
 h2,
 h3,
@@ -79,13 +77,13 @@ p {
     font-size: 16px;
 }
 
-/* FIGURE: Tangtangon ang default margin sa picture wrapper. */
+/* FIGURE: tangtangon ang default margin sa picture wrapper. */
 figure {
     min-width: 0;
     margin: 0;
 }
 
-/* ALL IMAGES: Mo-fill sa iyang figure container ug mo-crop gamit ang object-fit. */
+/* ALL IMAGES: mofill sa iyang figure container ug mo crop gamit ang object fit. */
 figure img {
     display: block;
     width: 100%;
@@ -93,7 +91,7 @@ figure img {
     object-fit: cover;
 }
 
-/* EYEBROW LABEL: Gamay nga uppercase label sa ibabaw sa section headings. */
+/* EYEBROW LABEL: gamay nga uppercase label sa ibabaw sa section headings. */
 .eyebrow {
     margin-bottom: 0;
     color: var(--terracotta);
@@ -109,10 +107,9 @@ figure img {
     display: none;
 }
 
-/* =========================================================
-   Stage 4 - Desktop layout
-   ========================================================= */
-
+/* 
+   Stage 4 - Desktop layout. */
+  
 /* HEADER: Cream background ug site name sa left side. */
 /* Sa mobile, ang MENU control makita sa right side. */
 /* Header */
@@ -133,8 +130,7 @@ figure img {
     display: none;
 }
 
-/* MAIN CONTAINER: Flex column aron ma-control ang order sa sections sa desktop ug mobile. */
-/* Main content follows the Figma section order */
+/* MAIN CONTAINER: flex column lang aron macontrol ang order sa sections sa desktop ug mobile. */
 main {
     display: flex;
     flex-direction: column;
@@ -142,7 +138,7 @@ main {
     margin: 0 auto;
 }
 
-/* Desktop navigation is placed after the Home / Hero section */
+/* desktop navigation ky ge butang naku after sa Home / Hero section */
 .desktop-nav {
     order: 2;
     min-height: 144px;
@@ -177,7 +173,7 @@ main {
     text-decoration: underline;
 }
 
-/* GENERAL SECTIONS: Tangtangon ang default border ug margin; kada section naa sariling padding. */
+/* GENERAL SECTIONS: tangtangon ang default border ug margin, kada section naay sariling padding. */
 /* General section settings */
 main > section {
     width: 100%;
@@ -186,7 +182,7 @@ main > section {
     border-radius: 0;
 }
 
-/* HOME / HERO: Two-column grid sa desktop. Text sa left; product photo sa right. */
+/* HOME / HERO: two column grid sa desktop. Text sa left; product photo sa right. */
 /* Home / Hero */
 #home {
     order: 1;
@@ -200,7 +196,7 @@ main > section {
     background-color: var(--cream);
 }
 
-/* HERO COPY: Dili pasagdan nga mo-overflow ang text sa iyang column. */
+/* HERO COPY: dili pasagdan nga mo overflow ang text sa iyang column. */
 .hero-copy {
     min-width: 0;
 }
@@ -243,7 +239,7 @@ main > section {
     background-color: #294735;
 }
 
-/* HERO PHOTO: Fixed photo area nga naay rounded corners. */
+/* HERO PHOTO: fixed photo area nga naay rounded corners. */
 .hero-photo {
     width: 100%;
     height: 360px;
@@ -255,7 +251,7 @@ main > section {
     border-radius: 12px;
 }
 
-/* ABOUT THE PROJECT: Sand background. Text sa left ug team photo sa right. */
+/* ABOUT THE PROJECT: sand background. text sa left ug team photo sa right. */
 /* About the Project */
 #about {
     order: 3;
@@ -264,7 +260,7 @@ main > section {
     background-color: var(--sand);
 }
 
-#about > /* EYEBROW LABEL: Gamay nga uppercase label sa ibabaw sa section headings. */
+#about > /* EYEBROW LABEL: gamay nga uppercase label sa ibabaw sa section headings. */
 .eyebrow {
     margin-bottom: 28px;
 }
@@ -274,7 +270,7 @@ main > section {
     color: var(--ink);
 }
 
-/* ABOUT CONTENT GRID: Two columns para dili magtapok ang paragraph ug picture. */
+/* ABOUT CONTENT GRID: two columns para dili magtapok ang paragraph ug picture. */
 .about-content {
     display: grid;
     grid-template-columns: minmax(0, 696px) minmax(0, 560px);
@@ -290,7 +286,7 @@ main > section {
     margin-bottom: 0;
 }
 
-/* ABOUT PHOTO: Wrapper sa team.jpg ug control sa picture height. */
+/* ABOUT PHOTO: wrapper sa team.jpg ug control sa picture height. */
 .about-photo {
     width: 100%;
     height: 349px;
@@ -306,7 +302,7 @@ main > section {
     border-radius: 8px;
 }
 
-/* PRACTICAL IDEAS: Three equal cards sa desktop. */
+/* PRACTICAL IDEAS: three equal cards sa desktop. */
 /* Practical Ideas / Tips */
 #tips {
     order: 4;
@@ -329,7 +325,7 @@ main > section {
     margin-bottom: 24px;
 }
 
-/* TIPS GRID: Tulo ka equal columns ug consistent nga gap. */
+/* TIPS GRID: tulo ka equal columns ug consistent nga gap. */
 .tips-grid {
     max-width: 1128px;
     display: grid;
@@ -337,7 +333,7 @@ main > section {
     gap: 24px;
 }
 
-/* TIP CARD: Sand-colored box para sa title ug explanation sa usa ka tip. */
+/* TIP CARD: sand colored box para sa title ug explanation sa isa ka tip. */
 .tip-card {
     min-height: 165px;
     padding: 24px;
@@ -355,7 +351,7 @@ main > section {
     line-height: 1.5;
 }
 
-/* OUR EXPERIENCE: Photo sa left; heading ug paragraphs sa right. */
+/* OUR EXPERIENCE: photo sa left; heading ug paragraphs sa right. */
 /* Our Experience */
 #experience {
     order: 5;
@@ -369,7 +365,7 @@ main > section {
     background-color: var(--sand);
 }
 
-/* CUSTOMER PHOTO: Ang customers.jpg occupies the left column. */
+/* CUSTOMER PHOTO: ang customers.jpg naka plastar sa left column. */
 .experience-photo {
     grid-column: 1;
     grid-row: 1 / span 2;
@@ -391,7 +387,7 @@ main > section {
     color: var(--ink);
 }
 
-/* EXPERIENCE TEXT: Ang duha ka descriptions naa ubos sa heading. */
+/* EXPERIENCE TEXT: ang duha ka descriptions naa ubos sa heading. */
 .experience-copy {
     grid-column: 2;
     grid-row: 2;
@@ -402,9 +398,9 @@ main > section {
     margin-bottom: 0;
 }
 
-/* ABOUT ME: Three desktop columns - profile photo, interests, ug biography. */
+/* ABOUT ME: three desktop columns - profile photo, interests, ug biography. */
 /* About Me */
-/* ABOUT ME GRID: Mao ni ang parent grid nga mo-arrange sa picture, interests, ug biography. */
+/* ABOUT ME GRID: mao ni ang parent grid nga mo arrange sa picture, interests, ug biography. */
 #about-me {
     order: 6;
     min-height: 369px;
@@ -423,7 +419,7 @@ main > section {
     margin: -10px 0 0 -7px;
 }
 
-/* PROFILE PHOTO: Jhay.jpg. Ang size ug position ani gi-control sa parent grid. */
+/* PROFILE PHOTO: Jhay.jpg. ang size ug position ani gi control sa parent grid. */
 .profile-photo {
     grid-column: 1;
     grid-row: 2;
@@ -439,7 +435,7 @@ main > section {
     border-radius: 15px;
 }
 
-/* INTERESTS: Ibutang sa tunga nga column, tupad sa profile picture. */
+/* INTERESTS: ibutang sa tunga nga column, tapad sa profile picture. */
 .about-me-interests {
     grid-column: 2;
     grid-row: 2;
@@ -459,7 +455,7 @@ main > section {
     padding-left: 24px;
 }
 
-/* BIOGRAPHY: Ibutang sa right column sa desktop. */
+/* BIOGRAPHY: ibutang sa right column sa desktop. */
 .about-me-copy {
     grid-column: 3;
     grid-row: 1 / span 2;
@@ -481,7 +477,7 @@ main > section {
     margin-bottom: 0;
 }
 
-/* CONCLUSION: Forest green background ug centered text sa desktop. */
+/* CONCLUSION: forest green background ug centered text sa desktop. */
 /* Conclusion */
 #conclusion {
     order: 7;
@@ -496,7 +492,7 @@ main > section {
     text-align: center;
 }
 
-#conclusion /* EYEBROW LABEL: Gamay nga uppercase label sa ibabaw sa section headings. */
+#conclusion /* EYEBROW LABEL: gamay nga uppercase label sa ibabaw sa section headings. */
 .eyebrow {
     margin-bottom: 16px;
     color: var(--sand);
@@ -513,7 +509,7 @@ main > section {
     color: var(--cream);
 }
 
-/* FOOTER: Brand text sa left ug creator/date sa right sa desktop. */
+/* FOOTER: brand text sa left ug creator/date sa right sa desktop. */
 /* Footer */
 footer {
     min-height: 84px;
@@ -541,11 +537,11 @@ footer p:last-child {
     line-height: 20px;
 }
 
-/* =========================================================
-   STAGE 5 - MOBILE LAYOUT (FIGMA FRAME: 390px)
-   Kining media query mo-apply kung 600px or mas gamay ang screen.
-   I-stack ang columns, cards, ug images para mo-fit sa phone.
-   ========================================================= */
+/* 
+   STAGE 5 - MOBILE LAYOUT ( 390px)
+   kaning media query mo apply kung 600px or mas gamay ang screen.
+   e stack ang columns, cards, ug images para mo-fit sa phone.
+    */
 @media screen and (max-width: 600px) {
     h1 {
         font-size: 13px;
@@ -613,16 +609,16 @@ footer p:last-child {
         padding: 36px 20px;
     }
 
-    /* MOBILE SECTION ORDER: Sa Figma mobile, Conclusion una before About Me. */
+    /* MOBILE SECTION ORDER: sa Figma mobile, conclusion una before About Me. */
     #home { order: 1; }
     #about { order: 2; }
     #tips { order: 3; }
     #experience { order: 4; }
     #conclusion { order: 5; }
-    /* ABOUT ME GRID: Mao ni ang parent grid nga mo-arrange sa picture, interests, ug biography. */
+    /* ABOUT ME GRID: mao ni ang parent grid nga mo-arrange sa picture, interests, ug biography. */
 #about-me { order: 6; }
 
-    /* HOME / HERO: Two-column grid sa desktop. Text sa left; product photo sa right. */
+    /* HOME / HERO: two column grid sa desktop. text sa left; product photo sa right. */
 /* Home / Hero */
     #home {
         height: auto;
@@ -633,7 +629,7 @@ footer p:last-child {
         padding: 36px 20px 48px;
     }
 
-    .hero-copy /* EYEBROW LABEL: Gamay nga uppercase label sa ibabaw sa section headings. */
+    .hero-copy /* EYEBROW LABEL: gamay nga uppercase label sa ibabaw sa section headings. */
 .eyebrow {
         margin-bottom: 16px;
     }
@@ -661,19 +657,19 @@ footer p:last-child {
         min-height: 48px;
     }
 
-    /* HERO PHOTO: Fixed photo area nga naay rounded corners. */
+    /* HERO PHOTO: fixed photo area nga naay rounded corners. */
 .hero-photo {
         height: 220px;
     }
 
-    /* ABOUT THE PROJECT: Sand background. Text sa left ug team photo sa right. */
+    /* ABOUT THE PROJECT: sand background. text sa left ug team photo sa right. */
 /* About the Project */
     #about {
         min-height: 510px;
         padding: 36px 20px;
     }
 
-    #about > /* EYEBROW LABEL: Gamay nga uppercase label sa ibabaw sa section headings. */
+    #about > /* EYEBROW LABEL: gamay nga uppercase label sa ibabaw sa section headings. */
 .eyebrow {
         margin-bottom: 16px;
     }
@@ -684,13 +680,13 @@ footer p:last-child {
         line-height: 1.3;
     }
 
-    /* ABOUT CONTENT GRID: Two columns para dili magtapok ang paragraph ug picture. */
+    /* ABOUT CONTENT GRID: two columns para dili magtapok ang paragraph ug picture. */
 .about-content {
         grid-template-columns: minmax(0, 1fr);
         gap: 16px;
     }
 
-    /* ABOUT PHOTO: Wrapper sa team.jpg ug control sa picture height. */
+    /* ABOUT PHOTO: wrapper sa team.jpg ug control sa picture height. */
 .about-photo {
         height: 220px;
         padding: 0;
@@ -700,7 +696,7 @@ footer p:last-child {
         height: 220px;
     }
 
-    /* TIPS SA MOBILE: Ang three cards mahimong vertical list. */
+    /* TIPS SA MOBILE: ang three cards mahimong vertical list. */
     #tips {
         min-height: 713px;
         padding: 36px 20px;
@@ -720,13 +716,13 @@ footer p:last-child {
         margin-bottom: 16px;
     }
 
-    /* TIPS GRID: Tulo ka equal columns ug consistent nga gap. */
+    /* TIPS GRID: tulo ka equal columns ug consistent nga gap. */
 .tips-grid {
         grid-template-columns: minmax(0, 1fr);
         gap: 16px;
     }
 
-    /* TIP CARD: Sand-colored box para sa title ug explanation sa usa ka tip. */
+    /* TIP CARD: sand colored box para sa title ug explanation sa usa ka tip. */
 .tip-card {
         min-height: 130px;
         padding: 20px;
@@ -736,7 +732,7 @@ footer p:last-child {
         font-size: 18px;
     }
 
-    /* EXPERIENCE SA MOBILE: Heading una, customer photo sunod, then description. */
+    /* EXPERIENCE SA MOBILE: heading una, customer photo sunod, then description. */
     #experience {
         min-height: 578px;
         grid-template-columns: minmax(0, 1fr);
@@ -756,21 +752,21 @@ footer p:last-child {
         line-height: 1.3;
     }
 
-    /* CUSTOMER PHOTO: Ang customers.jpg occupies the left column. */
+    /* CUSTOMER PHOTO: nya ang customers.jpg naka plastar sa left column. */
 .experience-photo {
         grid-column: 1;
         grid-row: 2;
         height: 220px;
     }
 
-    /* EXPERIENCE TEXT: Ang duha ka descriptions naa ubos sa heading. */
+    /* EXPERIENCE TEXT: ang duha ka descriptions naa ubos sa heading. */
 .experience-copy {
         grid-column: 1;
         grid-row: 3;
     }
 
-    /* ABOUT ME SA MOBILE: Profile picture ug interests magtapad; biography naa sa ubos. */
-    /* ABOUT ME GRID: Mao ni ang parent grid nga mo-arrange sa picture, interests, ug biography. */
+    /* ABOUT ME SA MOBILE: profile picture ug interests magtapad, biography naa sa ubos. */
+    /* ABOUT ME GRID: mao ni ang parent grid nga mo arrange sa picture, interests, ug biography. */
 #about-me {
         min-height: 515px;
         grid-template-columns: 111px minmax(0, 1fr);
@@ -785,7 +781,7 @@ footer p:last-child {
         margin: 0;
     }
 
-    /* PROFILE PHOTO: Jhay.jpg. Ang size ug position ani gi-control sa parent grid. */
+    /* PROFILE PHOTO: Jhay.jpg. ang size ug position ani gi control sa parent grid. */
 .profile-photo {
         grid-column: 1;
         grid-row: 2;
@@ -795,7 +791,7 @@ footer p:last-child {
         margin-left: 0;
     }
 
-    /* INTERESTS: Ibutang sa tunga nga column, tupad sa profile picture. */
+    /* INTERESTS: ibutang sa tunga nga column, tapad sa profile picture. */
 .about-me-interests {
         grid-column: 2;
         grid-row: 2;
@@ -816,7 +812,7 @@ footer p:last-child {
         margin-bottom: 12px;
     }
 
-    /* CONCLUSION SA MOBILE: Ibutang before About Me, sama sa Figma mobile design. */
+    /* CONCLUSION SA MOBILE: ibutang before about me, pareho sa figma mobile design. */
     #conclusion {
         min-height: 240px;
         align-items: flex-start;
@@ -824,7 +820,7 @@ footer p:last-child {
         text-align: left;
     }
 
-    #conclusion /* EYEBROW LABEL: Gamay nga uppercase label sa ibabaw sa section headings. */
+    #conclusion /* EYEBROW LABEL: gamay nga uppercase label sa ibabaw sa section headings. */
 .eyebrow {
         margin-bottom: 12px;
     }
@@ -839,7 +835,7 @@ footer p:last-child {
         max-width: none;
     }
 
-    /* FOOTER: Brand text sa left ug creator/date sa right sa desktop. */
+    /* FOOTER: brand text sa left ug creator/date sa right sa desktop. */
 /* Footer */
     footer {
         min-height: 96px;
@@ -856,7 +852,7 @@ footer p:last-child {
     }
 }
 
-/* TABLET / SMALL DESKTOP: Adjust ang padding ug column widths kung dili full 1440px ang screen. */
+/* TABLET / SMALL DESKTOP: adjust ang padding ug column widths kung dili full 1440px ang screen. */
 @media screen and (min-width: 601px) and (max-width: 1200px) {
     .site-header,
     footer {
@@ -868,7 +864,7 @@ footer p:last-child {
     #about,
     #tips,
     #experience,
-    /* ABOUT ME GRID: Mao ni ang parent grid nga mo-arrange sa picture, interests, ug biography. */
+    /* ABOUT ME GRID: mao ni ang parent grid nga mo arrange sa picture, interests, ug biography. */
 #about-me {
         padding-right: 40px;
         padding-left: 40px;
@@ -879,7 +875,7 @@ footer p:last-child {
         gap: 32px;
     }
 
-    /* ABOUT CONTENT GRID: Two columns para dili magtapok ang paragraph ug picture. */
+    /* ABOUT CONTENT GRID: two columns para dili magtapok ang paragraph ug picture. */
 .about-content {
         grid-template-columns: minmax(0, 1fr) minmax(0, 0.8fr);
         gap: 32px;
@@ -896,7 +892,7 @@ footer p:last-child {
         gap: 8px 16px;
     }
 
-    /* PROFILE PHOTO: Jhay.jpg. Ang size ug position ani gi-control sa parent grid. */
+    /* PROFILE PHOTO: Jhay.jpg. ang size ug position ani gi control sa parent grid. */
 .profile-photo {
         width: 180px;
         height: 183px;
@@ -907,12 +903,12 @@ footer p:last-child {
         gap: 32px;
     }
 
-    /* TIPS GRID: Tulo ka equal columns ug consistent nga gap. */
+    /* TIPS GRID: tulo ka equal columns ug consistent nga gap. */
 .tips-grid {
         gap: 16px;
     }
 
-    /* TIP CARD: Sand-colored box para sa title ug explanation sa usa ka tip. */
+    /* TIP CARD: sand colored box para sa title ug explanation sa usa ka tip. */
 .tip-card {
         padding: 20px;
     }
