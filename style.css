@@ -648,6 +648,10 @@ footer p:last-child {
         display: none;
     }
 
+    .desktop-bio {
+    display: none;
+    }
+
     .mobile-copy,
     .mobile-bio {
         display: block;
